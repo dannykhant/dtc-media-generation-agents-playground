@@ -1,0 +1,12 @@
+[project]
+name = "dtc-media-generation-agents-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "certifi>=2026.11.20",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "requests>=2.34.2",
+]
