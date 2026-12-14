@@ -223,4 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
 runs/
+.DS_Store

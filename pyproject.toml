@@ -6,7 +6,10 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "certifi>=2026.11.20",
+    "jupyterlab>=4.6.7",
+    "nebius-serverless>=0.3.0",
     "pillow>=13.0.0",
     "pydantic>=2.14.4",
+    "pydantic-ai>=2.81.0",
     "requests>=2.34.2",
 ]
